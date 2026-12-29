@@ -1,0 +1,26 @@
+[
+  [
+    "Raw reviews",
+    129971
+  ],
+  [
+    "Exact repeat rows removed",
+    119988
+  ],
+  [
+    "Same review text under another entry removed",
+    119955
+  ],
+  [
+    "Missing price, country or grape removed",
+    111511
+  ],
+  [
+    "Same wine and year reviewed twice: one kept",
+    110556
+  ],
+  [
+    "Fewer than 3 tasting traits removed",
+    92839
+  ]
+]
