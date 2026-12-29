@@ -83,7 +83,7 @@ The traits behave as a wine drinker would expect. Compared with all wines, straw
 
 ## 6. Method
 
-1. **Find the traits.** Each review is searched for 80 tasting traits in 8 families. I wrote the list for this project after looking at the most frequent words and word pairs. Different wordings are joined ("cassis" and "black currant"), longer names win over shorter ones, and phrases such as "no oak" are skipped.
+1. **Find the traits.** Each review is searched for 80 tasting traits in 8 families. The list was written for this project after looking at the most frequent words and word pairs. Different wordings are joined ("cassis" and "black currant"), longer names win over shorter ones, and phrases such as "no oak" are skipped.
 2. **Weigh them with TF-IDF.** A trait that few wines have counts for more than one that many share.
 3. **Compare with cosine similarity.** 100% means the same mix of traits, 0% means nothing shared. The critic's score only settles ties.
 4. **Put full matches first.** Cosine similarity can rank a short review with two of your three tastes above a longer review with all three. The app therefore lists wines that have everything you asked for first.
@@ -128,7 +128,7 @@ A search of all 92,839 wines takes about 0.02 seconds. My original project requi
 - **No real customers.** Sharing a grape is a stand-in for tasting alike, not proof that someone will enjoy the wine.
 - **Critic bias**, as measured above.
 - **A trait is present or absent.** "A hint of oak" and "massive oak" count the same.
-- **Hand-written vocabulary.** I chose the 80 traits while looking at this same data.
+- **Hand-written vocabulary.** The 80 traits were chosen while looking at this same data.
 - **Old prices.** They are US dollar prices from 2017 or earlier, not Kenyan shelf prices.
 - **Not the shop's stock.** The wines are Wine Enthusiast's, not The Wine Shop Kenya's.
 
