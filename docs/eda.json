@@ -1,0 +1,259 @@
+{
+  "steps": [
+    [
+      "Raw reviews",
+      129971
+    ],
+    [
+      "Exact repeat rows removed",
+      119988
+    ],
+    [
+      "Same review text under another entry removed",
+      119955
+    ],
+    [
+      "Missing price, country or grape removed",
+      111511
+    ],
+    [
+      "Same wine and year reviewed twice: one kept",
+      110556
+    ],
+    [
+      "Fewer than 3 tasting traits removed",
+      92839
+    ]
+  ],
+  "clean_rows": 110556,
+  "catalogue_rows": 92839,
+  "missing_raw": {
+    "country": 0.0,
+    "description": 0.0,
+    "designation": 0.288,
+    "points": 0.0,
+    "price": 0.069,
+    "province": 0.0,
+    "region_1": 0.163,
+    "region_2": 0.611,
+    "taster_name": 0.202,
+    "taster_twitter_handle": 0.24,
+    "title": 0.0,
+    "variety": 0.0,
+    "winery": 0.0
+  },
+  "countries": 42,
+  "grapes": 691,
+  "wineries": 15842,
+  "country_share": {
+    "US": 0.452,
+    "France": 0.143,
+    "Italy": 0.139,
+    "Spain": 0.054,
+    "Portugal": 0.04,
+    "Chile": 0.037
+  },
+  "kenya_wines": 0,
+  "south_africa_wines": 1137,
+  "points": {
+    "count": 110556.0,
+    "mean": 88.42,
+    "std": 3.1,
+    "min": 80.0,
+    "25%": 86.0,
+    "50%": 88.0,
+    "75%": 91.0,
+    "max": 100.0
+  },
+  "price": {
+    "count": 110556.0,
+    "mean": 35.61,
+    "std": 42.02,
+    "min": 4.0,
+    "25%": 17.0,
+    "50%": 25.0,
+    "75%": 42.0,
+    "max": 3300.0
+  },
+  "price_points_pearson": 0.41676352727946264,
+  "price_points_spearman": 0.6132677640446049,
+  "review_words": {
+    "count": 110556.0,
+    "mean": 40.7,
+    "std": 11.2,
+    "min": 3.0,
+    "25%": 33.0,
+    "50%": 40.0,
+    "75%": 47.0,
+    "max": 135.0
+  },
+  "traits_per_review": {
+    "count": 110556.0,
+    "mean": 4.76,
+    "std": 2.27,
+    "min": 0.0,
+    "25%": 3.0,
+    "50%": 5.0,
+    "75%": 6.0,
+    "max": 17.0
+  },
+  "reviews_with_no_trait": 0.012455226310647997,
+  "tasters": 19,
+  "style_counts": {
+    "Red": 55762,
+    "White": 29403,
+    "Sparkling": 3481,
+    "Rosé": 2715,
+    "Dessert & fortified": 968,
+    "Unknown": 510
+  },
+  "n_traits": 80,
+  "commonest": {
+    "cherry": 0.281,
+    "spicy": 0.246,
+    "oaky": 0.231,
+    "rich": 0.188,
+    "fresh": 0.183,
+    "herbal": 0.16
+  },
+  "rarest": {
+    "mango": 0.0127,
+    "light-bodied": 0.0119,
+    "banana": 0.008,
+    "green pepper": 0.0079,
+    "ginger": 0.0074,
+    "passion fruit": 0.0062
+  },
+  "distinctive": {
+    "Red": [
+      [
+        "black cherry",
+        1.6
+      ],
+      [
+        "leather",
+        1.6
+      ],
+      [
+        "blackcurrant",
+        1.6
+      ],
+      [
+        "blackberry",
+        1.6
+      ],
+      [
+        "cola",
+        1.6
+      ],
+      [
+        "tobacco",
+        1.6
+      ]
+    ],
+    "White": [
+      [
+        "pineapple",
+        3.0
+      ],
+      [
+        "tropical fruit",
+        2.9
+      ],
+      [
+        "pear",
+        2.9
+      ],
+      [
+        "melon",
+        2.8
+      ],
+      [
+        "lime",
+        2.8
+      ],
+      [
+        "grapefruit",
+        2.7
+      ]
+    ],
+    "Rosé": [
+      [
+        "strawberry",
+        7.3
+      ],
+      [
+        "red currant",
+        5.2
+      ],
+      [
+        "rose",
+        2.2
+      ],
+      [
+        "orange",
+        2.2
+      ],
+      [
+        "crisp",
+        2.1
+      ],
+      [
+        "raspberry",
+        2.1
+      ]
+    ],
+    "Sparkling": [
+      [
+        "bubbly",
+        21.8
+      ],
+      [
+        "green apple",
+        3.7
+      ],
+      [
+        "apple",
+        3.6
+      ],
+      [
+        "creamy",
+        3.2
+      ],
+      [
+        "nutty",
+        3.2
+      ],
+      [
+        "dry",
+        2.8
+      ]
+    ],
+    "Dessert & fortified": [
+      [
+        "sweet",
+        9.5
+      ],
+      [
+        "honey",
+        8.0
+      ],
+      [
+        "apricot",
+        7.3
+      ],
+      [
+        "caramel",
+        5.8
+      ],
+      [
+        "dried fruit",
+        3.9
+      ],
+      [
+        "nutty",
+        3.3
+      ]
+    ]
+  }
+}

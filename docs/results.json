@@ -1,0 +1,65 @@
+{
+  "wines": 92839,
+  "queries": 3000,
+  "k": 10,
+  "seed": 42,
+  "methods": {
+    "Random wines": {
+      "same_grape": 0.04566666666666667,
+      "same_grape_ci": 0.0026610160316362986,
+      "other_vintage": 0.0003333333333333333,
+      "other_vintage_ci": 0.0006533333333333332
+    },
+    "Random wines of the same type (red, white...)": {
+      "same_grape": 0.12090000000000002,
+      "same_grape_ci": 0.005785070413775609,
+      "other_vintage": 0.0003333333333333333,
+      "other_vintage_ci": 0.0006533333333333332
+    },
+    "Traits, all weighted equally": {
+      "same_grape": 0.20913333333333337,
+      "same_grape_ci": 0.008720204487240247,
+      "other_vintage": 0.009333333333333334,
+      "other_vintage_ci": 0.003441517656144667
+    },
+    "Traits with TF-IDF": {
+      "same_grape": 0.21803333333333338,
+      "same_grape_ci": 0.008990339462418135,
+      "other_vintage": 0.011,
+      "other_vintage_ci": 0.0037330372784692115
+    },
+    "Traits with TF-IDF, same type only (used in the app)": {
+      "same_grape": 0.2591,
+      "same_grape_ci": 0.0100271255050692,
+      "other_vintage": 0.013,
+      "other_vintage_ci": 0.004054133923205928
+    },
+    "Whole review text with TF-IDF": {
+      "same_grape": 0.20129999999999998,
+      "same_grape_ci": 0.007738393253256605,
+      "other_vintage": 0.015,
+      "other_vintage_ci": 0.004350423971244242
+    }
+  },
+  "tfidf_minus_equal": {
+    "same_grape": [
+      0.008899999999999998,
+      0.00425050848015753
+    ],
+    "other_vintage": [
+      0.0016666666666666668,
+      0.002355264280433154
+    ]
+  },
+  "critic_check": {
+    "same_critic_app": 0.3682287188306105,
+    "same_critic_random": 0.09002579535683577,
+    "same_grape_other_critics_app": 0.16311263972484955,
+    "same_grape_other_critics_random": 0.10567497850386931
+  },
+  "requested_traits_present": 0.9386,
+  "speed": {
+    "median_ms": 19.301239000014903,
+    "p95_ms": 24.393688150001935
+  }
+}
